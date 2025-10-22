@@ -3,15 +3,7 @@
 [![Badge de Tecnologias](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
 [![Badge de Tecnologias](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![Badge de Tecnologias](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
-
-## 📌 Demonstração
-
-Se o seu projeto estiver publicado no GitHub Pages, adicione o link aqui:
-
-🔗 **Acesse o Piano Virtual aqui:** [Seu Link do GitHub Pages]
-
-*(Se preferir, adicione uma captura de tela do projeto aqui!)*
-
+---
 ## 📝 Descrição do Projeto
 
 Este projeto é um **Simulador de Piano Virtual** totalmente funcional, desenvolvido como parte de um desafio de curso, com foco na manipulação da interface e interação com áudio no navegador. Ele transforma o teclado do computador em um instrumento musical, permitindo ao usuário tocar diferentes notas.
